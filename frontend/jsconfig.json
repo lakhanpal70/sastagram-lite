@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+      // ...
+      "baseUrl": ".",
+      // Suppress deprecation error until TypeScript 7.0 migration is done
+      "ignoreDeprecations": "6.0",
+      "paths": {
+        "@/*": [
+          "./src/*"
+        ]
+      }
+      // ...
+    }
+  }
